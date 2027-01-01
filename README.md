@@ -2,7 +2,7 @@
 <a href="https://www.naseer.pk/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" width="100%" alt="Muhammad Naseer, Flutter Developer. Peshawar, Pakistan. Now building LocalLoop and Islam2Go. 20+ apps shipped, 1.2M+ downloads, 4+ years building for iOS and Android.">
+    <img src="assets/banner-light.png" width="100%" alt="Muhammad Naseer, Flutter Developer. Now building LocalLoop and Islam2Go. 20+ apps shipped, 1.2M+ downloads.">
   </picture>
 </a>
 </p>
