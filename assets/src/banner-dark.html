@@ -1,25 +1,23 @@
 <!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&family=IBM+Plex+Mono:wght@400;600&display=block" rel="stylesheet"><style>
 *{margin:0;box-sizing:border-box}
 html,body{width:1280px;height:460px;overflow:hidden}
-body{background:#1c1917;color:#f6efe2;font-family:Literata,Georgia,serif;font-variant-numeric:lining-nums}
-.wrap{position:absolute;inset:0;padding:44px 56px 0;display:flex;flex-direction:column}
-.top{display:flex;align-items:center;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:15px;letter-spacing:.07em;text-transform:uppercase;color:rgba(246,239,226,.62)}
-.brand{display:flex;align-items:center;gap:14px}
-.mark{width:38px;height:38px;border-radius:3px;background:#f6efe2;color:#4d0808;font-family:Literata,Georgia,serif;font-weight:600;font-size:16px;letter-spacing:.04em;display:flex;align-items:center;justify-content:center}
-h1{font-weight:500;font-size:92px;line-height:1;letter-spacing:-.032em;margin-top:auto}
-.role{font-style:italic;font-weight:450;font-size:46px;line-height:1.1;letter-spacing:-.02em;color:#e6c46a;margin-top:8px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-top:1px solid #f6efe2}
-.stats div{padding:18px 28px 24px;border-left:1px solid rgba(246,239,226,.2);display:flex;align-items:baseline;gap:14px}
-.stats div:first-child{padding-left:0;border-left:0}
-.stats b{font-weight:500;font-size:40px;letter-spacing:-.03em}
-.stats span{font-family:'IBM Plex Mono',monospace;font-size:14px;letter-spacing:.07em;text-transform:uppercase;color:rgba(246,239,226,.62)}
-.line{display:flex;align-items:baseline;justify-content:space-between;margin-top:8px}
-.line .role{margin-top:0}
-.now{font-size:25px;letter-spacing:-.01em}
-.now span{font-family:'IBM Plex Mono',monospace;font-size:14px;letter-spacing:.07em;text-transform:uppercase;color:rgba(246,239,226,.62);margin-right:14px}
-</style></head><body><div class="wrap">
-<div class="top"><div class="brand"><div class="mark">MN</div><span>Peshawar, Pakistan · UTC+5</span></div><span>naseer.pk</span></div>
-<h1>Muhammad Naseer</h1>
-<div class="line"><div class="role">Flutter Developer</div><div class="now"><span>Now building</span>LocalLoop · Islam2Go</div></div>
-<div class="stats"><div><b>20+</b><span>Apps shipped</span></div><div><b>1.2M+</b><span>Downloads</span></div><div><b>4+ yrs</b><span>iOS &amp; Android</span></div></div>
-</div></body></html>
+body{background:#1c1917;color:#f6efe2;font-family:Literata,Georgia,serif;font-variant-numeric:lining-nums;padding:0 56px;display:flex;flex-direction:column}
+.mono{font-family:'IBM Plex Mono',monospace;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:rgba(246,239,226,.66);white-space:nowrap}
+.main{flex:1;display:flex;align-items:center;justify-content:space-between}
+h1{font-weight:600;font-size:100px;line-height:.98;letter-spacing:-.035em}
+.role{font-style:italic;font-weight:500;font-size:48px;line-height:1.1;letter-spacing:-.02em;color:#e6c46a;margin-top:14px}
+.now{display:flex;gap:36px}
+.app{width:184px;text-align:center}
+.app img{display:block;width:184px;height:184px;border-radius:42px;background:#fff;box-shadow:0 18px 30px -18px rgba(0,0,0,.45),0 0 0 1px rgba(246,239,226,.2)}
+.app b{display:block;font-weight:600;font-size:32px;letter-spacing:-.02em;margin-top:16px}
+.now-label{color:#e6c46a;font-weight:600;margin-bottom:18px}
+.foot{height:112px;border-top:1.5px solid #f6efe2;display:flex;align-items:center;justify-content:space-between}
+.stat{display:flex;align-items:baseline;gap:12px}
+.stat b{font-weight:600;font-size:40px;letter-spacing:-.03em}
+.icons{display:flex;gap:12px}
+.icons img{width:52px;height:52px;border-radius:12px;background:#fff;box-shadow:0 0 0 1px rgba(246,239,226,.2)}
+</style></head><body>
+<div class="main"><div><h1>Muhammad<br>Naseer</h1><div class="role">Flutter Developer</div></div>
+<div><div class="mono now-label">Now building</div><div class="now"><div class="app"><img src="icon-localloop.webp"><b>LocalLoop</b></div><div class="app"><img src="icon-islam2go.webp"><b>Islam2Go</b></div></div></div></div>
+<div class="foot"><div class="stat"><b>20+</b><span class="mono">Apps shipped</span></div><div class="stat"><b>1.2M+</b><span class="mono">Downloads</span></div><div class="icons"><img src="icon-daiary.webp"><img src="loopstudio-portal.webp"><img src="../apps/kluk.png"><img src="../apps/mint.png"><img src="../apps/bukbuk.png"><img src="../apps/sapere.png"><img src="../apps/pinelift.png"><img src="../apps/radiantnotes.png"></div></div>
+</body></html>
